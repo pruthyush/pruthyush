@@ -1,4 +1,10 @@
+![wave](https://capsule-render.vercel.app/api?type=waving&color=1D7A8C&height=100&section=header)
+
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=1D7A8C&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;VAPT+%26+Application+Security;Aspiring+Security+Analyst)
+
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1D7A8C&center=true&vCenter=true&width=500&lines=Burp+Suite+%7C+Nmap+%7C+OWASP+ZAP;Python+%7C+FastAPI+%7C+Docker;Kali+Linux+%7C+Networking+%7C+VAPT)
+
+![Terminal](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3000&pause=500&color=00FF00&background=000000&center=true&vCenter=true&width=600&lines=%24+whoami;pruthyush_a_s;%24+cat+role.txt;Cybersecurity+%7C+VAPT+%7C+Security+Analyst;%24+_)
 
 # 👋 Hi, I'm Pruthyush A S
 
@@ -19,14 +25,6 @@ I'm an MCA (Cybersecurity) student building hands-on experience in penetration t
 
 ### 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
 [![My Skills](https://skillicons.dev/icons?i=python,linux,docker,fastapi,git,github,bash,mysql)](https://skillicons.dev)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pruthyush&layout=compact&theme=dark)
@@ -37,7 +35,6 @@ I'm an MCA (Cybersecurity) student building hands-on experience in penetration t
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pruthyush&theme=dark)
 
-![snake](https://github.com/pruthyush/pruthyush/blob/output/github-contribution-grid-snake.svg)
 <!--
 **pruthyush/pruthyush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
