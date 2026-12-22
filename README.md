@@ -1,7 +1,5 @@
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=1D7A8C&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;VAPT+%26+Application+Security;Aspiring+Security+Analyst)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pruthyush&layout=compact&theme=dark)
-
 # 👋 Hi, I'm Pruthyush A S
 
 ### 🔐 Cybersecurity Enthusiast | VAPT & Application Security | Aspiring Security Analyst
@@ -21,11 +19,17 @@ I'm an MCA (Cybersecurity) student building hands-on experience in penetration t
 
 ### 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+[![My Skills](https://skillicons.dev/icons?i=python,linux,docker,fastapi,git,github,bash,mysql)](https://skillicons.dev)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pruthyush&layout=compact&theme=dark)
 
 ### 📊 GitHub Stats
 
