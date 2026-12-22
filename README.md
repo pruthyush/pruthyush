@@ -4,7 +4,6 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1D7A8C&center=true&vCenter=true&width=500&lines=Burp+Suite+%7C+Nmap+%7C+OWASP+ZAP;Python+%7C+FastAPI+%7C+Docker;Kali+Linux+%7C+Networking+%7C+VAPT)
 
-![Terminal](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3000&pause=500&color=00FF00&background=000000&center=true&vCenter=true&width=600&lines=%24+whoami;pruthyush_a_s;%24+cat+role.txt;Cybersecurity+%7C+VAPT+%7C+Security+Analyst;%24+_)
 
 # 👋 Hi, I'm Pruthyush A S
 
