@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Pruthyush A S
-
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=1D7A8C&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;VAPT+%26+Application+Security;Aspiring+Security+Analyst)
 ### 🔐 Cybersecurity Enthusiast | VAPT & Application Security | Aspiring Security Analyst
 
 I'm an MCA (Cybersecurity) student building hands-on experience in penetration testing and secure development.
