@@ -1,5 +1,9 @@
-# 👋 Hi, I'm Pruthyush A S
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=1D7A8C&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;VAPT+%26+Application+Security;Aspiring+Security+Analyst)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pruthyush&layout=compact&theme=dark)
+
+# 👋 Hi, I'm Pruthyush A S
+
 ### 🔐 Cybersecurity Enthusiast | VAPT & Application Security | Aspiring Security Analyst
 
 I'm an MCA (Cybersecurity) student building hands-on experience in penetration testing and secure development.
@@ -9,7 +13,11 @@ I'm an MCA (Cybersecurity) student building hands-on experience in penetration t
 - 🏆 Solved 20+ CTF challenges across PicoCTF, TryHackMe, HackTheBox & OverTheWire
 - 🥉 3rd Place — CTF Competition, JAIN University, Kochi
 - 💬 Ask me about OWASP Top 10, VAPT, Python, networking
-- 📫 Reach me: aspruthyush@gmail.com
+- 📫 Reach me:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pruthyushas)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pruthyush-portfolio.vercel.app)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aspruthyush@gmail.com)
 
 ### 🛠️ Tech Stack
 
@@ -23,6 +31,9 @@ I'm an MCA (Cybersecurity) student building hands-on experience in penetration t
 
 ![Pruthyush's GitHub stats](https://github-readme-stats.vercel.app/api?username=pruthyush&show_icons=true&theme=dark)
 
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pruthyush&theme=dark)
+
+![snake](https://github.com/pruthyush/pruthyush/blob/output/github-contribution-grid-snake.svg)
 <!--
 **pruthyush/pruthyush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
